@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Coach Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🤝 Sales Coach Pro</h1>
+    <p class="subtitle">Interactive Voice Roleplay Trainer</p>
+
+    <div class="controls">
+      <input type="text" id="repName" placeholder="Enter your name" />
+      <select id="scenario">
+        <option value="residential">Residential</option>
+        <option value="auto">Auto</option>
+        <option value="commercial">Commercial</option>
+      </select>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="moderate">Moderate</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button id="beginBtn">🎬 Begin Roleplay</button>
+      <button id="switchBtn">🔁 Switch Role</button>
+      <button id="micBtn">🎤 Speak</button>
+      <button id="endBtn">✅ End & Save</button>
+    </div>
+
+    <div id="messages"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
